@@ -17,6 +17,7 @@
 
 		/* If transpiling with TypeScript: */
 		"module": "NodeNext",
+		"rootDir": "..",
 		"outDir": "dist",
 		"sourceMap": true,
 
@@ -25,7 +26,8 @@
 		"paths": {
 			"@/*": ["./src/*"],
 			"$shared/*": ["../shared/*"]
-		}
+		},
+		"types": ["node", "jest"]
 	},
 	"include": ["**/*.ts", "../shared/types/Return.ts", "../shared/constants.ts"],
 	"exclude": ["node_modules"]
