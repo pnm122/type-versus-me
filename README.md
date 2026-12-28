@@ -96,7 +96,7 @@ DATABASE_URL=postgresql://[USER]:[PASSWORD]@[HOST]:[PORT]/[DATABASE]?schema=[SCH
 `/app/.env`:
 
 ```sh
-NEXT_PUBLIC_DEV_SOCKET_URL="http://localhost:5000" # the Socket.io server is hosted on port 5000 by default
+NEXT_PUBLIC_DEV_SOCKET_URL="http://localhost:9876" # the Socket.io server is hosted on port 9876 by default
 AUTH_SECRET=[SECRET] # a cryptographically secure random string of at least 32 characters (see https://authjs.dev/getting-started/deployment#auth_secret)
 AUTH_GOOGLE_ID=[GOOGLE_CLIENT_ID]
 AUTH_GOOGLE_SECRET=[GOOGLE_SECRET]

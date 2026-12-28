@@ -30,11 +30,8 @@
     "realtime/**/*.{js,ts}": "npm run test:realtime --"
   },
   "dependencies": {
-    "@prisma/client": "^6.2.1",
+    "@prisma/client": "^6.19.3",
     "husky": "^9.1.7",
-    "prisma": "^6.3.0"
-  },
-  "overrides": {
-    "next": "16.2.10"
+    "prisma": "^6.19.3"
   }
 }
