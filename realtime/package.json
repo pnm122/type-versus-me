@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "scripts": {
     "dev": "npx tsx watch src/index.ts",
-    "build": "npm run generate && npx tsc && npx tsc-alias && copyfiles -u 1 \"./static/**/*.txt\" ./dist/realtime/static",
+    "build": "npm run generate && npx tsc6 && npx tsc-alias && copyfiles -u 1 \"./static/**/*.txt\" ./dist/realtime/static",
     "start": "node dist/realtime/src/index.js",
     "test": "jest",
     "test:related": "jest --findRelatedTests --passWithNoTests",
@@ -19,6 +19,7 @@
   "devDependencies": {
     "@eslint/js": "^9.17.0",
     "@types/jest": "^29.5.14",
+    "@typescript/old": "npm:typescript@^6.0.2",
     "@typescript/native": "npm:typescript@^7.1.2",
     "copyfiles": "^2.4.1",
     "eslint": "^9.17.0",
